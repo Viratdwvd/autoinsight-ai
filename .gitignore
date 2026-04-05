@@ -1,0 +1,71 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+ENV/
+
+# ── Environment ───────────────────────────────────────────────────────────────
+.env
+*.env
+
+# ── Data (never commit raw data) ─────────────────────────────────────────────
+data/uploads/
+data/processed/
+data/vectorstore/
+data/docs/
+
+# ── Model weights (use HuggingFace Hub or Git LFS instead) ───────────────────
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+optimizer.pt
+rng_state.pth
+scaler.pt
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+logs/*.jsonl
+logs/*.log
+
+# ── Reports ───────────────────────────────────────────────────────────────────
+generated_reports/
+
+# ── OS / IDE ──────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MLflow
+mlruns/
+!mlruns/.gitkeep
+
+# Joblib saved models
+data/models/
+*.joblib
